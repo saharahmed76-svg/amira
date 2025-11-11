@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "158460904a00588d96ac26a55451eea5"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/mrw",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mrw/index.html",
+        "type": "file",
+        "md5": "456065ee53abc81b989cdfd0cc6a1de4"
+    },
+    {
+        "path": "discovering-the-power-of-online-quran-lessons-a-modern-path-to-spiritual-growth",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discovering-the-power-of-online-quran-lessons-a-modern-path-to-spiritual-growth/index.html",
+        "type": "file",
+        "md5": "123d820da919084adbf3af02cec6062d"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "df61668ff36a492ad929fb5e41271431"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "1f60a5ae67dfe276eabc2bc6a97bceeb"
+    },
+    {
+        "path": "how-online-quran-lessons-are-changing-the-way-muslims-learn-the-holy-quran",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/how-online-quran-lessons-are-changing-the-way-muslims-learn-the-holy-quran/index.html",
+        "type": "file",
+        "md5": "3b82a7976098531ebfbd9d7a93140eb6"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "cc7daa49ee7295c4a2731ce95646592b"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/qran.jpg",
+        "type": "file",
+        "md5": "13ce0df07614d95f86a03770ae7c7876"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/qran-2xl.jpg",
+        "type": "file",
+        "md5": "2ae4acf9242268616131ce6f6a90f5af"
+    },
+    {
+        "path": "/media/website/responsive/qran-lg.jpg",
+        "type": "file",
+        "md5": "2ae4acf9242268616131ce6f6a90f5af"
+    },
+    {
+        "path": "/media/website/responsive/qran-md.jpg",
+        "type": "file",
+        "md5": "3008f2f61df4da7be63b24e91bc75113"
+    },
+    {
+        "path": "/media/website/responsive/qran-sm.jpg",
+        "type": "file",
+        "md5": "062cea331680a44b7f822b813dbc3e44"
+    },
+    {
+        "path": "/media/website/responsive/qran-xl.jpg",
+        "type": "file",
+        "md5": "2ae4acf9242268616131ce6f6a90f5af"
+    },
+    {
+        "path": "/media/website/responsive/qran-xs.jpg",
+        "type": "file",
+        "md5": "ffa4ff77899a020f1480e977de41bddb"
+    },
+    {
+        "path": "online-quran-class-a-gateway-to-spiritual-learning-in-the-digital-era",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-class-a-gateway-to-spiritual-learning-in-the-digital-era/index.html",
+        "type": "file",
+        "md5": "b7c712678140f70e7ef56622a6d0df79"
+    },
+    {
+        "path": "online-quran-class-bringing-the-holy-quran-to-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-class-bringing-the-holy-quran-to-your-home/index.html",
+        "type": "file",
+        "md5": "f618f6040581ad70962587c68911164f"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "ae6e974f830b53f44c5e4708c28f39c6"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "ee9bdaf95405b5384637565cc19f7662"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "1f4df8ff1970259a575f886c716d7005"
+    },
+    {
+        "path": "the-importance-of-online-quran-lessons-in-todays-world",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/the-importance-of-online-quran-lessons-in-todays-world/index.html",
+        "type": "file",
+        "md5": "5f0f89caab002599dfa6c27eb92809f0"
+    }
+]
